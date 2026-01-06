@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài tập bài 3</title>
+</head>
+<body>
+    <div class="Question_1">
+        <h2>Câu 1: Tạo form Đăng ký tài khoản</h2>
+    <p>
+        <strong>Yêu cầu: </strong>Tạo form <b>Đăng ký tài khoản</b> như bên dưới.
+    </p>
+    <form>
+        <label for="name">Họ tên: </label>
+        <br>
+        <input type="text" id="name" name="name" placeholder="Ví dụ: levana">
+        <br>
+        <label for="email">Email: </label>
+        <br>
+        <input type="email" id="email" name="email" placeholder="Ví dụ: levana@gmail.com">
+        <br>
+        <label for="password">Mật khẩu: </label>
+        <br>
+        <input type="password" id="password" name="password" required>
+        <br>
+        <br>
+        <input type="submit" value="Đăng ký">
+    </form>
+    </div>
+
+    <div class="Question_2">
+        <h2>Câu 2: Tạo form Đăng ký chi tiết</h2>
+    <p>
+       <strong>Yêu cầu: </strong>Tạo form <b>Đăng ký chi tiết</b> như bên dưới.
+    </p>
+
+    <form>
+        <label for="name">Họ tên: </label>
+        <br>
+        <input type="text" id="name" name="name">
+        <br>
+        <label for="email">Email: </label>
+        <br>
+        <input type="email" id="email" name="email">
+        <br>
+        <label for="password">Mật khẩu: </label>
+        <br>
+        <input type="password" id="password" name="password">
+        <br>
+        <label for="confirm-password">Xác nhận mật khẩu: </label>
+        <br>
+        <input type="password" id="confirm-password" name="confirm-password">
+        <br>
+        <label type="text">Giới tính</label>
+        <br>
+        <input type="radio" name="gender" id="Nam" value="Nam">
+        <label for="Nam">Nam</label>
+        <br>
+        <input type="radio" name="gender" id="Nu" value="Nu">
+        <label for="Nu">Nữ</label>
+        <br>
+        <input type="radio" name="gender" id="Khac" value="Khac">
+        <label for="Khac">Khác</label>
+        <br>
+        <label for="country">Quốc gia: </label>
+        <br>
+        <select id="country" name="country">
+            <option value="vn">Việt Nam</option>
+            <option value="tl">Thái Lan</option>
+            <option value="nb">Nhật Bản</option>
+        </select>
+        <br>
+        <br>
+        <input type="submit" value="Đăng ký">
+    </form>
+    </div>
+
+    <div class="Question_3">
+        <h2>Câu 3: Tạo form Đánh giá sản phẩm</h2>
+        <p>
+            <strong>Yêu cầu: </strong>Tạo form <b>Đánh giá sản phẩm</b> như bên dưới.
+        </p>
+        <form>
+            <label for="product-name">Tên sản phẩm: </label>
+            <br>
+            <input type="text" id="product-name" name="product-name">
+            <br>
+            <label for="rate">Đánh giá</label>
+            <br>
+            <input type="radio" name="rate" id="rate-5" value="5">
+            <label for="rate-5">5 sao</label>
+            <br>
+            <input type="radio" name="rate" id="rate-4" value="4">
+            <label for="rate-4">4 sao</label>
+            <br>
+            <input type="radio" name="rate" id="rate-3" value="3">
+            <label for="rate-3">3 sao</label>
+            <br>
+            <input type="radio" name="rate" id="rate-2" value="2">
+            <label for="rate-2">2 sao</label>
+            <br>
+            <input type="radio" name="rate" id="rate-1" value="1">
+            <label for="rate-1">1 sao</label>
+            <br>
+            <label for="comments">Bình luận: </label>
+            <br>
+            <textarea id="comments" name="comments"></textarea>
+            <br>
+            <br>
+            <input type="submit" value="Gửi đánh giá">
+        </form>
+    </div>
+
+    <div class="Question_4">
+        <h2>Câu 4: Tạo form liên hệ</h2>
+        <p>
+            <strong>Yêu cầu: </strong>Tạo form <b>Liên hệ</b> như bên dưới.
+        </p>
+        <form>
+            <label for="name">Họ và tên:</label>
+            <br>
+            <input type="text" id="name" name="name">
+            <br>
+            <label for="email">Email:</label>
+            <br>
+            <input type="email" id="email" name="email">
+            <br>
+            <label for="message">Nội dung tin nhắn:</label>
+            <br>
+            <textarea id="message" name="message"></textarea>
+            <br>
+            <input type="submit" value="Gửi tin nhắn">
+        </form>
+    </div>
+
+    <div class="Question_5">
+        <h2>Câu 5: Tạo form Đặt phòng khách sạn</h2>
+        <p>
+            <strong>Yêu cầu: </strong>Tạo form <b>Đặt phòng khách sạn</b> như bên dưới.
+        </p>
+        <form>
+            <label for="name">Họ và tên:</label>
+            <br>
+            <input type="text" id="name" name="name">
+            <br>
+            <label for="email">Email:</label>
+            <br>
+            <input type="email" id="email" name="email">
+            <br>
+            <label for="check-in">Ngày nhận phòng:</label>
+            <br>
+            <input type="date" id="check-in" name="check-in">
+            <br>
+            <label for="check-out">Ngày trả phòng:</label>
+            <br>
+            <input type="date" id="check-out" name="check-out">
+            <br>
+            <label for="room-type">Loại phòng:</label>
+            <br>
+            <select id="room-type" name="room-type">
+                <option value="classic">Phòng thường</option>
+                <option value="vip">Phòng VIP</option>
+                <option value="family">Phòng gia đình</option>
+            </select>
+            <br>
+            <label for="special-requests">Yêu cầu đặc biệt:</label>
+            <br>
+            <textarea id="special-requests" name="special-requests"></textarea>
+            <br>
+            <br>
+            <input type="submit" value="Đặt phòng">
+        </form>
+    </div>
+
+    <div class="Question_6">
+        <h2>Câu 6: Tạo form Tìm kiếm</h2>
+        <p>
+            <strong>Yêu cầu: </strong>Tạo form <b>Tìm kiếm</b> như bên dưới.
+        </p>
+        <form>
+            <input type="text" id="search-query" name="search-query" placeholder="Nhập từ khóa...">
+            <input type="submit" value="Tìm kiếm">
+        </form>
+    </div>
+</body>
+</html>
